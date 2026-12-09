@@ -1,0 +1,283 @@
+:host {
+  display: block;
+  font-family: system-ui, sans-serif;
+  color: #172033;
+}
+
+main {
+  max-width: 1000px;
+  margin-inline: auto;
+  padding-inline: 1.5rem;
+}
+
+#contact,
+#experience,
+#projects,
+.fun-section {
+  padding-block: 1.5rem;
+}
+
+main section > h2 {
+  margin: 0 0 1rem;
+}
+
+.content {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 300px);
+  align-items: center;
+  gap: 3rem;
+  padding-block: clamp(3rem, 6vw, 5rem);
+  box-sizing: border-box;
+}
+
+.content h1 {
+  margin: 0 0 1.5rem;
+  font-size: clamp(2rem, 3.5vw, 3rem);
+  line-height: 1.1;
+}
+
+.content p {
+  max-width: 55ch;
+  line-height: 1.65;
+  color: #465268;
+}
+
+.right-side img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 1rem;
+}
+
+#contact {
+  border-top: 1px solid #dce1e8;
+}
+
+.social-links {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.social-links a[href^="mailto:"] {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.social-links a {
+  color: #465268;
+}
+
+.social-links a:hover,
+.social-links a:focus-visible {
+  color: #1d4ed8;
+}
+
+.social-links svg {
+  display: block;
+  width: 26px;
+  height: 26px;
+  fill: currentColor;
+}
+
+.social-links .email-icon {
+  fill: none;
+}
+
+.experience-card {
+  --card-bg: #f3f7ff;
+  --card-accent: #7b9ce0;
+
+  padding: 1.25rem 1.5rem;
+  background: var(--card-bg);
+  border: 1px solid #dce3ee;
+  border-inline-start: 4px solid var(--card-accent);
+  border-radius: 12px;
+}
+
+.experience-card + .experience-card {
+  margin-block-start: 1rem;
+}
+
+.experience-card:nth-of-type(2) {
+  --card-bg: #f7f4ff;
+  --card-accent: #a692d4;
+}
+
+.experience-card:nth-of-type(3) {
+  --card-bg: #f1f8f5;
+  --card-accent: #79ad98;
+}
+
+.experience-card h3 {
+  margin: 0 0 0.4rem;
+}
+
+.experience-card p {
+  max-width: 75ch;
+  margin: 0.6rem 0 0;
+  line-height: 1.6;
+}
+
+.experience-card .card-meta,
+.project-card .card-meta {
+  color: #526075;
+  font-size: 0.9rem;
+}
+
+.experience-card .card-meta {
+  color: #334155;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.role-heading {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.company-logo,
+.school-logo {
+  width: 28px;
+  height: auto;
+  flex-shrink: 0;
+  margin-inline-start: auto;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 1.5rem;
+  background: #fff;
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  transition: border-color 180ms ease, box-shadow 180ms ease;
+}
+
+.project-card:hover,
+.project-card:focus-within {
+  border-color: #7b9ce0;
+  box-shadow: 0 6px 18px rgb(23 32 51 / 8%);
+}
+
+.project-card h3 {
+  margin: 0 0 0.5rem;
+}
+
+.project-card p {
+  margin: 0 0 0.75rem;
+  line-height: 1.6;
+}
+
+.fun-card {
+  padding: clamp(1.25rem, 3vw, 1.5rem);
+  background: #f3f7ff;
+  border: 1px solid #dce3ee;
+  border-radius: 12px;
+}
+
+.fun-card p {
+  max-width: 60ch;
+  margin: 0;
+  line-height: 1.6;
+}
+
+.resume-link,
+.project-card a {
+  border: 1px solid #dce3ee;
+  border-radius: 8px;
+  color: #234678;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 150ms ease, border-color 150ms ease;
+}
+
+.resume-link {
+  display: inline-block;
+  margin-top: 0.75rem;
+  padding: 0.6rem 1rem;
+  border-color: #b9c9e6;
+  background: #fff;
+}
+
+.resume-link:hover,
+.resume-link:focus-visible {
+  background-color: #f3f7ff;
+  border-color: #7b9ce0;
+}
+
+.content .resume-link {
+  background-color: #234678;
+  border-color: #234678;
+  color: #fff;
+}
+
+.content .resume-link:hover,
+.content .resume-link:focus-visible {
+  background-color: #172f53;
+  border-color: #172f53;
+}
+
+.project-card a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-top: auto;
+  padding: 0.45rem 0.75rem;
+  background-color: #f3f7ff;
+}
+
+.project-card a:hover,
+.project-card a:focus-visible {
+  background-color: #e7efff;
+  border-color: #7b9ce0;
+}
+
+.resume-link:focus-visible,
+.project-card a:focus-visible {
+  outline: 2px solid #234678;
+  outline-offset: 3px;
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .experience-card {
+    transition: transform 180ms ease, box-shadow 180ms ease;
+  }
+
+  .experience-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgb(23 32 51 / 9%);
+  }
+}
+
+@media (max-width: 650px) {
+  .content,
+  .project-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .content {
+    gap: 2rem;
+  }
+
+  .right-side img {
+    max-width: 240px;
+  }
+
+  .experience-card {
+    padding-inline: 1rem;
+  }
+
+  .role-heading {
+    align-items: flex-start;
+  }
+}

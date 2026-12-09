@@ -1,1 +1,9 @@
-/* You can add global styles to this file, and also import other style files */
+body {
+  margin: 0;
+  background: radial-gradient(
+    ellipse 65% 440px at 75% 0%,
+    #e8efff 0%,
+    #f5f8ff 65%,
+    #fff 100%
+  );
+}

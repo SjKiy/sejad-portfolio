@@ -1,3 +1,9 @@
 [build]
 command = "npm run build"
 publish = "dist/sejad-portfolio/browser"
+
+[[headers]]
+for = "/*"
+
+[headers.values]
+X-Robots-Tag = "noindex"

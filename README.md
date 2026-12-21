@@ -1,4 +1,4 @@
-# Sejad Kiyam | Portfolio
+# Portfolio
 
 Personal portfolio website showcasing my software engineering experience, projects, and education.
 
